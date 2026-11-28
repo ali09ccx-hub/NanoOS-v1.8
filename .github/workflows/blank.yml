@@ -34,3 +34,4 @@ jobs:
             out/kernel-version.txt
             out/rootfs.img
             out/boot.log
+            
